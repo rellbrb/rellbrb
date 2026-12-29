@@ -26,7 +26,7 @@
 ## 📂 Featured Projects
 
 - [SQL learning log](https://github.com/rellbrb/SQL-learning-log): my SQL lessons, practice queries and notes, updated as I go
-- [My Data School blog](https://www.thedataschool.co.uk/blog/darrell-barovbe/): posts from my time at The Data School
+- [My Data School profile](https://www.thedataschool.co.uk/blog/darrell-barovbe/): a bit about me, plus all my blog posts
 
 
 
